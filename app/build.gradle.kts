@@ -8,7 +8,7 @@ plugins {
 
 
 android {
-    namespace = "com.example.actividadparcialseria"
+    namespace = "com.example.actividadparcial2v2"
     compileSdk = 34
 
     defaultConfig {
